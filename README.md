@@ -1,10 +1,11 @@
-# Prime_divisors
-this program returns the number of prime divisors of a number.
+# Prime Divisors
 
-this program calculates the number of prime divisors by checking if the prime numbers from 2 to the square root of the number. it also calculates the remaining prime divisors(corresponding divisors) by dividing the founded prime divisors to the number that you enter, and then it checks to see if that number is also a prime number or not. for example the square root of 35 is 5.9, so it checks to see which prime numbers from 2 to 5 are a divisor of 35, and it founds only 5, but 7 is also a prime divisor of 35, so it divides 5(the founded prime divisor) to 35(our number), and the result is 7, and 7 is a prime number and a prime divisor of 35. and you also don't need to worry about numbers that have repeated prime factors, my program can handle that.
+This program returns the number of prime divisors of a number.
 
-another example to solve here: the entered number: 210, we calculate the square root of 210 which is 14.4(the program cunts the floating part, so it is 14). the program checks what are the prime numbers of between 2 and 14(it also calculates 14), the loop starts from 2, 2 is a prime number, and it is also a prime number of 210 so it adds 1 to the number of prime numbers of 210(it uses a dictionary). then it checks the corresponding prime divisors, 210/2 is 105, but 105 is not a prime divisor, so it doesn't add up any number to the prime divisors of 210. this process goes on till it reaches 14, and after processing 14, the loop ends and it returns the prime divisors of 210.
+It calculates the number of prime divisors by checking whether primes from 2 through the square root of the entered number divide it. It also calculates the remaining prime divisors using their corresponding divisors.
 
-if the number that you enter is a prime number, it returns 1, because a prime number has only two divisors and they're 1 and itself, and because 1 is not a prime number, the only prime divisor of a prime number is itself(it has only 1 prime divisor that is why it returns 1), if the number that you enter has for example 3 prime divisors, it returns 3. for example 100 has 2 prime divisors, 2 and 5 so it returns 2.
+For example, for the number 210, the square root is approximately 14.49. The program discards the fractional part and uses 14. It checks the prime numbers from 2 through 14, including 2, 3, 5, 7, 11, and 13, and determines which ones divide 210. It also identifies the corresponding remaining prime divisors.
 
-there is one more thing about the code. this program can actually take up to 10 numbers, and returns their prime divisors, but I commented them when I was testing it. you can activate this ability by removing those comments from the code, if you even know a little about python, you can change the code in a way that it takes even more than 10 numbers, because the way it takes the input and prints the output is very simple.a
+If the entered number is prime, the program returns 1 because a prime number has only one prime divisor: itself. The number 1 is not prime.
+
+The program can also process up to 10 numbers and return their prime divisors. This functionality is commented out when testing the program. To use it, uncomment the relevant code.
