@@ -8,3 +8,9 @@ Another example: The entered number is 210. We calculate the square root of 210,
 If the number that you enter is a prime number, it returns 1, because a prime number has only two divisors: 1 and itself. Since 1 is not a prime number, the only prime divisor of a prime number is itself (it has only 1 prime divisor, which is why it returns 1). If the number that you enter has, for example, 3 prime divisors, it returns 3. For example, 100 has 2 prime divisors, 2 and 5, so it returns 2.
 
 There is one more thing about the code. This program can actually take up to 10 numbers and return their prime divisors, but I commented them out when I was testing it. You can activate this ability by removing those comments from the code. If you know even a little about Python, you can change the code in a way that it takes even more than 10 numbers, because the way it takes the input and prints the output is very simple.
+
+e.g:
+input: 100
+output:
+{100: 2} # it has 2 prime divisors
+{100: {2, 5}} # its prime divisors are 2 and 5
